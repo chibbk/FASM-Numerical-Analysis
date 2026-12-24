@@ -10,7 +10,7 @@
 
 This project solves the same math problems in three programming languages: **MATLAB**, covered in the MTH 243 course at the American University of Sharjah; **R**, an open-source MATLAB alternative; and **Assembly**, specifically the x86 architecture and its x87 floating-point unit.
 
-There are 19 code files and 2 plots. The [full report](Mathematical%20Operations%20in%20Programming%20Languages.pdf) walks through the code and its output.
+There are 19 code files and 2 plots.
 
 <p align="center">
   <img src="images/streak.svg" alt="" width="100%">
